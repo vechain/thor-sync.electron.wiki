@@ -26,6 +26,7 @@
 - [Connex API](https://connex.vecha.in/#/)
 - [Connex Implementation Test](https://connex-impl-test.vecha.in/)
 - [Testnet faucet](https://faucet.vecha.in/)
+- [VeChain Explorer (Official)](https://explore.vechain.org)
 
 ## Demos:
 - [Buy me a coffee](https://github.com/vechain/buy-me-a-coffee) - A demo allows your supporter to support your work by donating VET
